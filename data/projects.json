@@ -1,0 +1,62 @@
+[
+  {
+    "id": "prj-1",
+    "title": { "es": "Autopista Regional del Norte", "en": "Northern Regional Highway" },
+    "description": { "es": "Construccion de 45km de autopista de doble calzada con puentes vehiculares y sistema de drenaje completo.", "en": "Construction of 45km dual carriageway highway with vehicular bridges and complete drainage system." },
+    "category": "roads",
+    "image": "/images/about-bg.jpg",
+    "location": "Santander, Colombia",
+    "year": 2024,
+    "featured": true
+  },
+  {
+    "id": "prj-2",
+    "title": { "es": "Acueducto Municipal Piedecuesta", "en": "Piedecuesta Municipal Aqueduct" },
+    "description": { "es": "Sistema de acueducto para 50,000 habitantes con planta de tratamiento y red de distribucion.", "en": "Aqueduct system for 50,000 inhabitants with treatment plant and distribution network." },
+    "category": "hydraulic",
+    "image": "/images/hero-bg.jpg",
+    "location": "Piedecuesta, Santander",
+    "year": 2023,
+    "featured": true
+  },
+  {
+    "id": "prj-3",
+    "title": { "es": "Centro Comercial Plaza Mayor", "en": "Plaza Mayor Shopping Center" },
+    "description": { "es": "Estructura de concreto reforzado y acero de 5 niveles con estacionamiento subterraneo.", "en": "5-level reinforced concrete and steel structure with underground parking." },
+    "category": "structures",
+    "image": "/images/crane.jpg",
+    "location": "Bucaramanga, Colombia",
+    "year": 2023,
+    "featured": false
+  },
+  {
+    "id": "prj-4",
+    "title": { "es": "Estabilizacion Talud Km 42", "en": "Slope Stabilization Km 42" },
+    "description": { "es": "Obra geotecnica de estabilizacion de talud con muros anclados y drenaje profundo en zona de alto riesgo.", "en": "Geotechnical slope stabilization work with anchored walls and deep drainage in high-risk area." },
+    "category": "geotechnical",
+    "image": "/images/bulldozer.jpg",
+    "location": "Via Bogota-Bucaramanga",
+    "year": 2024,
+    "featured": false
+  },
+  {
+    "id": "prj-5",
+    "title": { "es": "Relleno Controlado San Gil", "en": "San Gil Controlled Landfill" },
+    "description": { "es": "Construccion de relleno sanitario controlado con sistema de impermeabilizacion y manejo de lixiviados.", "en": "Construction of controlled sanitary landfill with waterproofing system and leachate management." },
+    "category": "earthworks",
+    "image": "/images/dump-truck.jpg",
+    "location": "San Gil, Santander",
+    "year": 2022,
+    "featured": false
+  },
+  {
+    "id": "prj-6",
+    "title": { "es": "Puente Vehicular Rio Chicamocha", "en": "Chicamocha River Vehicle Bridge" },
+    "description": { "es": "Puente de 120m en concreto postensado con capacidad para trafico pesado y diseno sismo-resistente.", "en": "120m post-tensioned concrete bridge with heavy traffic capacity and earthquake-resistant design." },
+    "category": "structures",
+    "image": "/images/about-bg.jpg",
+    "location": "Canon del Chicamocha, Santander",
+    "year": 2024,
+    "featured": true
+  }
+]

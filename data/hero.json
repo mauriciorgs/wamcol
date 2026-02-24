@@ -1,0 +1,25 @@
+{
+  "title": {
+    "es": "Soluciones en Ingenieria Civil y Alquiler de Maquinaria Pesada",
+    "en": "Civil Engineering Solutions & Heavy Machinery Rental"
+  },
+  "subtitle": {
+    "es": "Mas de 15 anos construyendo el futuro de la infraestructura colombiana. Especializados en obras civiles, infraestructura vial y el alquiler de maquinaria pesada de alto rendimiento.",
+    "en": "Over 15 years building the future of Colombian infrastructure. Specialized in civil works, road infrastructure and high-performance heavy machinery rental."
+  },
+  "ctaPrimary": {
+    "es": "Solicitar Cotizacion",
+    "en": "Request a Quote"
+  },
+  "ctaSecondary": {
+    "es": "Ver Equipos",
+    "en": "View Equipment"
+  },
+  "backgroundImage": "/images/hero-bg.jpg",
+  "stats": {
+    "years": 15,
+    "projects": 250,
+    "equipment": 80,
+    "clients": 120
+  }
+}

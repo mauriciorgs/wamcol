@@ -1,0 +1,56 @@
+[
+  {
+    "id": "eq-1",
+    "name": { "es": "Excavadora Hidraulica", "en": "Hydraulic Excavator" },
+    "category": "excavation",
+    "image": "/images/excavator.jpg",
+    "specs": { "es": "20-30 toneladas | Motor diesel | Alcance 10m", "en": "20-30 tons | Diesel engine | 10m reach" },
+    "rates": { "hourly": 350000, "daily": 2500000, "monthly": 45000000 },
+    "available": true
+  },
+  {
+    "id": "eq-2",
+    "name": { "es": "Bulldozer D6", "en": "Bulldozer D6" },
+    "category": "earthworks",
+    "image": "/images/bulldozer.jpg",
+    "specs": { "es": "18 toneladas | 200 HP | Hoja 3.2m", "en": "18 tons | 200 HP | 3.2m blade" },
+    "rates": { "hourly": 400000, "daily": 2800000, "monthly": 50000000 },
+    "available": true
+  },
+  {
+    "id": "eq-3",
+    "name": { "es": "Grua Movil 50T", "en": "Mobile Crane 50T" },
+    "category": "lifting",
+    "image": "/images/crane.jpg",
+    "specs": { "es": "50 toneladas | Alcance 40m | Pluma telescopica", "en": "50 tons | 40m reach | Telescopic boom" },
+    "rates": { "hourly": 600000, "daily": 4200000, "monthly": 75000000 },
+    "available": true
+  },
+  {
+    "id": "eq-4",
+    "name": { "es": "Volqueta 15m3", "en": "Dump Truck 15m3" },
+    "category": "transport",
+    "image": "/images/dump-truck.jpg",
+    "specs": { "es": "15m3 capacidad | 350 HP | 6x4", "en": "15m3 capacity | 350 HP | 6x4" },
+    "rates": { "hourly": 250000, "daily": 1800000, "monthly": 32000000 },
+    "available": true
+  },
+  {
+    "id": "eq-5",
+    "name": { "es": "Retroexcavadora", "en": "Backhoe Loader" },
+    "category": "excavation",
+    "image": "/images/excavator.jpg",
+    "specs": { "es": "8 toneladas | 100 HP | Multifuncion", "en": "8 tons | 100 HP | Multifunction" },
+    "rates": { "hourly": 200000, "daily": 1500000, "monthly": 28000000 },
+    "available": true
+  },
+  {
+    "id": "eq-6",
+    "name": { "es": "Rodillo Compactador", "en": "Roller Compactor" },
+    "category": "earthworks",
+    "image": "/images/bulldozer.jpg",
+    "specs": { "es": "12 toneladas | Vibratorio | Doble tambor", "en": "12 tons | Vibratory | Double drum" },
+    "rates": { "hourly": 280000, "daily": 2000000, "monthly": 36000000 },
+    "available": false
+  }
+]

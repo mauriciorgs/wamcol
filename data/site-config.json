@@ -1,0 +1,26 @@
+{
+  "companyName": "WAMCOL SAS",
+  "mission": {
+    "es": "Brindar soluciones integrales en ingenieria civil y alquiler de maquinaria pesada, contribuyendo al desarrollo de la infraestructura colombiana con calidad, responsabilidad y compromiso.",
+    "en": "Provide comprehensive solutions in civil engineering and heavy machinery rental, contributing to the development of Colombian infrastructure with quality, responsibility and commitment."
+  },
+  "vision": {
+    "es": "Ser la empresa lider en ingenieria civil y alquiler de maquinaria pesada en la region, reconocida por la excelencia en nuestros servicios, la innovacion tecnologica y el desarrollo sostenible.",
+    "en": "To be the leading company in civil engineering and heavy machinery rental in the region, recognized for excellence in our services, technological innovation and sustainable development."
+  },
+  "values": [
+    { "es": "Calidad y Excelencia", "en": "Quality & Excellence" },
+    { "es": "Compromiso y Responsabilidad", "en": "Commitment & Responsibility" },
+    { "es": "Innovacion Tecnologica", "en": "Technological Innovation" },
+    { "es": "Seguridad Integral", "en": "Comprehensive Safety" }
+  ],
+  "address": "Km 5 Via Giron, Zona Industrial, Bucaramanga, Santander, Colombia",
+  "phone": "+57 (607) 634-5678",
+  "email": "info@wamcol.com.co",
+  "socialLinks": {
+    "facebook": "https://facebook.com/wamcolsas",
+    "instagram": "https://instagram.com/wamcolsas",
+    "linkedin": "https://linkedin.com/company/wamcolsas",
+    "whatsapp": "https://wa.me/573001234567"
+  }
+}

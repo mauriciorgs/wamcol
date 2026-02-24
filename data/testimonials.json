@@ -1,0 +1,38 @@
+[
+  {
+    "id": "tst-1",
+    "clientName": "Carlos Ramirez",
+    "company": "Constructora Andina S.A.",
+    "role": "Gerente de Proyectos",
+    "quote": { "es": "WAMCOL SAS ha sido un socio estrategico en nuestros proyectos de infraestructura vial. Su maquinaria esta en excelentes condiciones y el servicio es impecable.", "en": "WAMCOL SAS has been a strategic partner in our road infrastructure projects. Their machinery is in excellent condition and the service is impeccable." },
+    "rating": 5,
+    "featured": true
+  },
+  {
+    "id": "tst-2",
+    "clientName": "Maria Fernanda Lopez",
+    "company": "Municipio de Piedecuesta",
+    "role": "Directora de Obras Publicas",
+    "quote": { "es": "Contratamos a WAMCOL para el acueducto municipal y quedamos muy satisfechos. Cumplieron con los plazos y la calidad supero nuestras expectativas.", "en": "We hired WAMCOL for the municipal aqueduct and we were very satisfied. They met the deadlines and the quality exceeded our expectations." },
+    "rating": 5,
+    "featured": true
+  },
+  {
+    "id": "tst-3",
+    "clientName": "Andres Felipe Torres",
+    "company": "Torres & Asociados Ingenieros",
+    "role": "Ingeniero Principal",
+    "quote": { "es": "El alquiler de maquinaria con WAMCOL es de primera. Equipos bien mantenidos, precios competitivos y disponibilidad inmediata.", "en": "Machinery rental with WAMCOL is first class. Well-maintained equipment, competitive prices and immediate availability." },
+    "rating": 5,
+    "featured": true
+  },
+  {
+    "id": "tst-4",
+    "clientName": "Laura Patricia Gomez",
+    "company": "Invias Regional Santander",
+    "role": "Supervisora de Obra",
+    "quote": { "es": "Profesionalismo y compromiso en cada obra. WAMCOL es garantia de calidad en la region.", "en": "Professionalism and commitment in every project. WAMCOL is a guarantee of quality in the region." },
+    "rating": 4,
+    "featured": false
+  }
+]

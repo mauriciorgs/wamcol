@@ -1,0 +1,51 @@
+[
+  {
+    "id": "srv-1",
+    "title": { "es": "Ingenieria Civil y Mantenimiento Edilicio", "en": "Civil Engineering & Building Maintenance" },
+    "description": { "es": "Diseno, construccion y mantenimiento de edificaciones comerciales, residenciales e industriales con los mas altos estandares de calidad.", "en": "Design, construction and maintenance of commercial, residential and industrial buildings with the highest quality standards." },
+    "icon": "Building2",
+    "featured": false
+  },
+  {
+    "id": "srv-2",
+    "title": { "es": "Infraestructura Vial", "en": "Road Infrastructure" },
+    "description": { "es": "Construccion y mantenimiento de carreteras, autopistas y vias urbanas. Pavimentacion, senalizacion y drenaje vial.", "en": "Construction and maintenance of roads, highways and urban roads. Paving, signaling and road drainage." },
+    "icon": "Route",
+    "featured": false
+  },
+  {
+    "id": "srv-3",
+    "title": { "es": "Obras Geotecnicas", "en": "Geotechnical Works" },
+    "description": { "es": "Estudios de suelos, estabilizacion de taludes, pilotaje y cimentaciones profundas para garantizar la seguridad estructural.", "en": "Soil studies, slope stabilization, piling and deep foundations to ensure structural safety." },
+    "icon": "Mountain",
+    "featured": false
+  },
+  {
+    "id": "srv-4",
+    "title": { "es": "Obras Sanitarias e Hidraulicas", "en": "Sanitary & Hydraulic Works" },
+    "description": { "es": "Construccion de acueductos, alcantarillados, plantas de tratamiento y sistemas de distribucion de agua potable.", "en": "Construction of aqueducts, sewage systems, treatment plants and drinking water distribution systems." },
+    "icon": "Droplets",
+    "featured": false
+  },
+  {
+    "id": "srv-5",
+    "title": { "es": "Estructuras de Concreto y Metal", "en": "Concrete & Metal Structures" },
+    "description": { "es": "Diseno y construccion de estructuras en concreto reforzado y acero estructural para puentes, edificios y obras especiales.", "en": "Design and construction of reinforced concrete and structural steel structures for bridges, buildings and special works." },
+    "icon": "Factory",
+    "featured": false
+  },
+  {
+    "id": "srv-6",
+    "title": { "es": "Rellenos y Movimiento de Tierras", "en": "Landfills & Earthworks" },
+    "description": { "es": "Excavaciones masivas, rellenos controlados, nivelacion de terrenos y preparacion de sitios para grandes proyectos.", "en": "Massive excavations, controlled landfills, land leveling and site preparation for large projects." },
+    "icon": "Layers",
+    "featured": false
+  },
+  {
+    "id": "srv-7",
+    "title": { "es": "Alquiler de Maquinaria Pesada", "en": "Heavy Machinery Rental" },
+    "description": { "es": "Nuestra principal linea de negocio. Flota moderna de excavadoras, bulldozers, retroexcavadoras, gruas, volquetas y mas. Disponibilidad inmediata y mantenimiento incluido.", "en": "Our main line of business. Modern fleet of excavators, bulldozers, backhoe loaders, cranes, dump trucks and more. Immediate availability and maintenance included." },
+    "icon": "Truck",
+    "featured": true
+  }
+]
